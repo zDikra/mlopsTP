@@ -5,3 +5,7 @@ mlruns/
 mlartifacts/
 mlflow.db
 *.joblib
+
+models/
+data/prepare/
+reports/*.png
