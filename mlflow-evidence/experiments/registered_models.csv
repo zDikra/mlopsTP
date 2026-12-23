@@ -1,0 +1,6 @@
+model_name,version,stage,status,run_id
+fraude-flaml,1,None,READY,2de83d68bfdd468db403f7b7c4808d57
+fraude-h2o,1,None,READY,cabef752fd004c45bea04159e98e374b
+fraude-tp1,1,None,READY,ccbd060c0d1e4e3cbdcfef60efac4890
+fraude-tp2,1,None,READY,75e9a76ed5dc4a36bcb7db1b26835ad6
+medicament-generique,3,None,READY,6438cd31fda64672a1616ae9e47c4a5d

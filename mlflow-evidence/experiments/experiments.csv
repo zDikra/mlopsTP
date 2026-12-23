@@ -1,0 +1,12 @@
+experiment_id,name,lifecycle_stage
+10,tp8-explicabilite,active
+9,tp6-automl-deploiement,active
+8,tp5-automl,active
+7,medicaments-pipeline4,active
+6,medicaments-pipeline,active
+5,medicaments-exploration,active
+4,tp3-registre,active
+3,tp2-pipeline,active
+2,tp1-decouverte,active
+1,fraude-detection,active
+0,Default,active
