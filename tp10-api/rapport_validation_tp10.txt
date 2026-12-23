@@ -1,0 +1,48 @@
+RAPPORT DE VALIDATION - TP10 MLOPS
+Date : 2026-12-02T18:31:58
+
+=== FICHIERS ===
+OK : appel.py
+OK : flask_app.py
+OK : fastapi_app.py
+OK : api/main.py
+OK : api/main_lent.py
+OK : api/main_securisee.py
+OK : api/brouillon.py
+OK : tests/test_api.py
+OK : tests/test_securite.py
+OK : tests/charge.py
+OK : attaques/deviner_cle.py
+OK : attaques/entrees_piegees.py
+OK : attaques/inonder.py
+OK : Dockerfile
+OK : Dockerfile.mauvais
+OK : requirements.txt
+
+=== TESTS PYTEST ===
+..........                                                               [100%]
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\dash\testing\plugin.py:104
+  C:\Users\Hp\tp-mlops\.venv\Lib\site-packages\dash\testing\plugin.py:104: PytestRemovedIn10Warning: The hookimpl pytest_addhooks uses old-style configuration options (marks or attributes).
+  Please use the pytest.hookimpl(tryfirst=True) decorator instead
+   to configure the hooks.
+   See https://docs.pytest.org/en/latest/deprecations.html#configuring-hook-specs-impls-using-markers
+    @pytest.mark.tryfirst
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 1 warning in 5.44s
+
+
+Code de sortie : 0
+
+=== COMPILATION PYTHON ===
+OK : api\brouillon.py
+OK : api\main.py
+OK : api\main_lent.py
+OK : api\main_securisee.py
+OK : tests\charge.py
+OK : tests\test_api.py
+OK : tests\test_securite.py
+OK : attaques\deviner_cle.py
+OK : attaques\entrees_piegees.py
+OK : attaques\inonder.py

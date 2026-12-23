@@ -1,11 +1,72 @@
-﻿.venv/
+﻿# Python
+.venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials/
+
+# Models and generated artifacts
 mlruns/
 mlartifacts/
 mlflow.db
+*.pkl
 *.joblib
+*.skops
 
-models/
+# DVC
+.dvc/cache/
+
+# Data
 data/prepare/
-reports/*.png
+data/*fuite*
+*.db
+
+# Logs
+*.log
+
+# Docker
+.Docker/
+
+# JavaScript / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.flutter/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive datasets and model binaries
+data/*.csv
+*.pkcls
+models/
+
+# Flutter generated files
+.dart_tool/
+**/flutter/generated_plugin_registrant.*
+**/flutter/generated_plugins.cmake
+
